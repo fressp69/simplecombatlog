@@ -1,0 +1,11 @@
+# Length of the combat tag
+combat-seconds: 30
+# BOSSBAR, CHAT or BOTH
+display: BOSSBAR
+# ZOMBIFY or BOXIN
+punishment: ZOMBIFY
+# Also punish players who are kicked while in combat
+punish-kicks: false
+zombie-health: 20
+box-seconds: 300
+

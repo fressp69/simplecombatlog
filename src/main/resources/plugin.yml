@@ -1,0 +1,5 @@
+name: CombatLog
+version: '1.0.0'
+main: dev.combatlog.CombatLogPlugin
+api-version: '1.21.11'
+
